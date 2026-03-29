@@ -1,0 +1,16 @@
+abstract class Device {
+    protected int id;
+    protected String name;
+
+    public Device(int id, String name) {
+        this.id = id;
+        this.name = name;
+    }
+
+    abstract void turnOn();
+    abstract void turnOff();
+
+    void showBasicInfo() {
+        System.out.println("[" + id + "] Thiết bị: " + name);
+    }
+}
